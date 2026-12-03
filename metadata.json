@@ -1,0 +1,11 @@
+{
+  "name": "Nimbus Roofing IQ",
+  "description": "Nimbus Roofing IQ - Agent-CEO hierarchy & Pitch Audit Agent (AgentRole.MEASUREMENT) for geometry reconstruction and workflow automation.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
